@@ -45,13 +45,13 @@ function App() {
               İlgilendiğim Alanlar
             </h2>
             
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 md:gap-8">
+            <div className="flex flex-wrap justify-center gap-6 md:gap-8 max-w-2xl mx-auto">
               {socialLinks.map((link, index) => (
                 <SocialLink
                   key={index}
                   platform={link.platform}
                   url={link.url}
-                  className="animate-fade-in-up"
+                  className="animate-fade-in-up w-32 md:w-36"
                   style={{ animationDelay: `${index * 0.1}s` }}
                 />
               ))}
