@@ -21,6 +21,21 @@
   letter-spacing: -0.02em;
 }
 
+/* Background artistic text for Eg3dev3 */
+.background-text {
+  font-family: 'Dancing Script', cursive;
+  font-weight: 600;
+  background: linear-gradient(45deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05), rgba(255,255,255,0.1));
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: background-gradient-shift 4s ease-in-out infinite;
+  text-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+  letter-spacing: 0.05em;
+  transform: rotate(-5deg);
+}
+
 .egomen-title:hover {
   animation: gradient-shift 1s ease-in-out infinite, glow-pulse 2s ease-in-out infinite;
 }
