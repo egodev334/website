@@ -21,19 +21,20 @@
   letter-spacing: -0.02em;
 }
 
-/* Background artistic text for Eg3dev3 */
+/* Background artistic text for Eg4dev3 */
 .background-text {
   font-family: 'Dancing Script', cursive;
   font-weight: 600;
-  background: linear-gradient(45deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05), rgba(255,255,255,0.1));
+  background: linear-gradient(45deg, rgba(255,255,255,0.08), rgba(255,255,255,0.04), rgba(255,255,255,0.08));
   background-size: 300% 300%;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
   animation: background-gradient-shift 4s ease-in-out infinite;
-  text-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.08);
   letter-spacing: 0.05em;
-  transform: rotate(-5deg);
+  transform: rotate(-3deg);
+  margin-top: 2rem;
 }
 
 .egomen-title:hover {
