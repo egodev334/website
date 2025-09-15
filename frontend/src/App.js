@@ -59,28 +59,7 @@ function App() {
           </div>
         </section>
         
-        {/* Additional Sections for Infinite Scroll */}
-        <section className="relative py-32 px-6">
-          <div className="max-w-6xl mx-auto text-center">
-            <h2 className="about-title text-5xl md:text-6xl text-white mb-16 font-bold">
-              Hakkımda
-            </h2>
-            <div className="about-content max-w-4xl mx-auto">
-              <p className="about-text text-xl md:text-2xl text-white/70 leading-relaxed mb-8">
-                <span className="highlight-word">Merhaba!</span> Ben <span className="highlight-word">Egomen</span>, yazılım geliştirme ve yaratıcı projeler konusunda 
-                <span className="highlight-word"> tutkulu</span> bir geliştiriciyim.
-              </p>
-              <p className="about-text text-xl md:text-2xl text-white/70 leading-relaxed mb-8">
-                <span className="highlight-word">Teknoloji dünyasında</span> kendimi sürekli geliştirmeye odaklanıyorum ve 
-                <span className="highlight-word"> yeni deneyimler</span> keşfetmeyi seviyorum.
-              </p>
-              <p className="about-text text-xl md:text-2xl text-white/70 leading-relaxed">
-                Her projede <span className="highlight-word">yaratıcılık</span> ve <span className="highlight-word">teknik mükemmellik</span> 
-                arasında mükemmel dengeyi kurmaya çalışıyorum.
-              </p>
-            </div>
-          </div>
-        </section>
+        {/* Removed About Section */}
         
         {/* Skills Section */}
         <section className="relative py-32 px-6 bg-white/5">
