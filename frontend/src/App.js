@@ -24,10 +24,10 @@ function App() {
         
         {/* Hero Section */}
         <section className="relative min-h-screen flex flex-col items-center justify-center px-6">
-          {/* Background Text - Eg3dev3 */}
-          <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-            <h1 className="background-text text-[20vw] md:text-[15vw] lg:text-[12vw] text-white/8 select-none tracking-widest">
-              Eg3dev3
+          {/* Background Text - Eg4dev3 */}
+          <div className="absolute inset-0 flex items-end justify-center pointer-events-none pb-32">
+            <h1 className="background-text text-[15vw] md:text-[12vw] lg:text-[10vw] text-white/6 select-none tracking-widest">
+              Eg4dev3
             </h1>
           </div>
           
