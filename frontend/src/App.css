@@ -45,6 +45,11 @@
   50% { background-position: 100% 50%; }
 }
 
+@keyframes background-gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
 @keyframes glow-pulse {
   0%, 100% { 
     text-shadow: 0 0 50px rgba(255, 255, 255, 0.3);
