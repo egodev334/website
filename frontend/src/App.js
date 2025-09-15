@@ -5,9 +5,7 @@ import SocialLink from "./components/SocialLink";
 import ContactSection from "./components/ContactSection";
 
 const socialLinks = [
-  { platform: "roblox", url: "#" },
   { platform: "twitter", url: "#" },
-  { platform: "discord", url: "#" },
   { platform: "instagram", url: "#" },
   { platform: "github", url: "#" },
   { platform: "linkedin", url: "#" }
