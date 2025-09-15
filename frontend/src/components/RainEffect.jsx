@@ -17,22 +17,23 @@ const RainEffect = () => {
     window.addEventListener('resize', resizeCanvas);
 
     const raindrops = [];
-    const maxRaindrops = 100;
+    const maxRaindrops = 150;
 
     // Create raindrop class
     class Raindrop {
       constructor() {
         this.x = Math.random() * canvas.width;
         this.y = Math.random() * canvas.height;
-        this.speed = Math.random() * 5 + 2;
-        this.size = Math.random() * 2 + 1;
-        this.opacity = Math.random() * 0.6 + 0.4;
+        this.speed = Math.random() * 8 + 4;
+        this.size = Math.random() * 3 + 2;
+        this.opacity = Math.random() * 0.8 + 0.6;
+        this.length = Math.random() * 15 + 10;
       }
 
       update() {
         this.y += this.speed;
-        if (this.y > canvas.height) {
-          this.y = -10;
+        if (this.y > canvas.height + 20) {
+          this.y = -this.length;
           this.x = Math.random() * canvas.width;
         }
       }
@@ -40,11 +41,20 @@ const RainEffect = () => {
       draw() {
         ctx.save();
         ctx.globalAlpha = this.opacity;
-        ctx.fillStyle = 'white';
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.9)';
+        ctx.lineWidth = this.size;
+        ctx.lineCap = 'round';
         
-        // Draw realistic raindrop shape
+        // Draw realistic raindrop as a line
         ctx.beginPath();
-        ctx.ellipse(this.x, this.y, this.size * 0.5, this.size * 2, 0, 0, 2 * Math.PI);
+        ctx.moveTo(this.x, this.y);
+        ctx.lineTo(this.x, this.y + this.length);
+        ctx.stroke();
+        
+        // Add a small droplet effect at the bottom
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.7)';
+        ctx.beginPath();
+        ctx.arc(this.x, this.y + this.length, this.size * 0.8, 0, 2 * Math.PI);
         ctx.fill();
         
         ctx.restore();
